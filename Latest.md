@@ -1,37 +1,37 @@
 # Latest Autobuilds
 
-[linux64-gpl-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n7.1.4-linux64-gpl-7.1.tar.xz)
+[linux64-gpl-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n7.1.4-linux64-gpl-7.1.tar.xz)
 
-[linux64-gpl-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n8.0.2-linux64-gpl-8.0.tar.xz)
+[linux64-gpl-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n8.0.2-linux64-gpl-8.0.tar.xz)
 
-[linux64-gpl](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-N-124426-g5bbc00c05d-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-N-124432-g837cf8e38f-linux64-gpl.tar.xz)
 
-[linux64-lgpl-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n7.1.4-linux64-lgpl-7.1.tar.xz)
+[linux64-lgpl-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n7.1.4-linux64-lgpl-7.1.tar.xz)
 
-[linux64-lgpl-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n8.0.2-linux64-lgpl-8.0.tar.xz)
+[linux64-lgpl-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n8.0.2-linux64-lgpl-8.0.tar.xz)
 
-[linux64-lgpl](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-N-124426-g5bbc00c05d-linux64-lgpl.tar.xz)
+[linux64-lgpl](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-N-124432-g837cf8e38f-linux64-lgpl.tar.xz)
 
-[linux64-nonfree-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n7.1.4-linux64-nonfree-7.1.tar.xz)
+[linux64-nonfree-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n7.1.4-linux64-nonfree-7.1.tar.xz)
 
-[linux64-nonfree-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n8.0.2-linux64-nonfree-8.0.tar.xz)
+[linux64-nonfree-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n8.0.2-linux64-nonfree-8.0.tar.xz)
 
-[linux64-nonfree](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-N-124426-g5bbc00c05d-linux64-nonfree.tar.xz)
+[linux64-nonfree](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-N-124432-g837cf8e38f-linux64-nonfree.tar.xz)
 
-[linuxarm64-gpl-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n7.1.4-linuxarm64-gpl-7.1.tar.xz)
+[linuxarm64-gpl-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n7.1.4-linuxarm64-gpl-7.1.tar.xz)
 
-[linuxarm64-gpl-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n8.0.2-linuxarm64-gpl-8.0.tar.xz)
+[linuxarm64-gpl-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n8.0.2-linuxarm64-gpl-8.0.tar.xz)
 
-[linuxarm64-gpl](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-N-124426-g5bbc00c05d-linuxarm64-gpl.tar.xz)
+[linuxarm64-gpl](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-N-124432-g837cf8e38f-linuxarm64-gpl.tar.xz)
 
-[linuxarm64-lgpl-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n7.1.4-linuxarm64-lgpl-7.1.tar.xz)
+[linuxarm64-lgpl-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n7.1.4-linuxarm64-lgpl-7.1.tar.xz)
 
-[linuxarm64-lgpl-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n8.0.2-linuxarm64-lgpl-8.0.tar.xz)
+[linuxarm64-lgpl-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n8.0.2-linuxarm64-lgpl-8.0.tar.xz)
 
-[linuxarm64-lgpl](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-N-124426-g5bbc00c05d-linuxarm64-lgpl.tar.xz)
+[linuxarm64-lgpl](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-N-124432-g837cf8e38f-linuxarm64-lgpl.tar.xz)
 
-[linuxarm64-nonfree-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n7.1.4-linuxarm64-nonfree-7.1.tar.xz)
+[linuxarm64-nonfree-7.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n7.1.4-linuxarm64-nonfree-7.1.tar.xz)
 
-[linuxarm64-nonfree-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-n8.0.2-linuxarm64-nonfree-8.0.tar.xz)
+[linuxarm64-nonfree-8.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-n8.0.2-linuxarm64-nonfree-8.0.tar.xz)
 
-[linuxarm64-nonfree](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-10-13-20/ffmpeg-N-124426-g5bbc00c05d-linuxarm64-nonfree.tar.xz)
+[linuxarm64-nonfree](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-05-11-14-59/ffmpeg-N-124432-g837cf8e38f-linuxarm64-nonfree.tar.xz)
