@@ -1,5 +1,5 @@
 # Latest Autobuilds
 
-[linux64-gpl-8.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-09-07-17-17/ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-gpl-8.1.tar.xz)
+[linux64-gpl-8.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-09-08-16-06/ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-gpl-8.1.tar.xz)
 
-[linux64-nonfree-8.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-09-07-17-17/ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-nonfree-8.1.tar.xz)
+[linux64-nonfree-8.1](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-09-08-16-06/ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-nonfree-8.1.tar.xz)
