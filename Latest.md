@@ -1,5 +1,5 @@
 # Latest Autobuilds
 
-[linux64-gpl-9.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-10-17-17-11/ffmpeg-n9.0.2-28-g669f5ab083-linux64-gpl-9.0.tar.xz)
+[linux64-gpl-9.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-10-18-15-27/ffmpeg-n9.0.2-28-g669f5ab083-linux64-gpl-9.0.tar.xz)
 
-[linux64-nonfree-9.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-10-17-17-11/ffmpeg-n9.0.2-28-g669f5ab083-linux64-nonfree-9.0.tar.xz)
+[linux64-nonfree-9.0](https://github.com/5hojib/FFmpeg-Builds/releases/download/autobuild-2026-10-18-15-27/ffmpeg-n9.0.2-28-g669f5ab083-linux64-nonfree-9.0.tar.xz)
